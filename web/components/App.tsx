@@ -1,4 +1,4 @@
-import InvoicePage from './InvoicePage.tsx';
+import InvoicePage from '../src/InvoicePage';
 
 export default function App() {
     return <InvoicePage/>;
